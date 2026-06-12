@@ -85,7 +85,5 @@ File location: `data/agritechevolved/recipe/planter/trees/<mod_id>/<sapling_name
 Tree recipes use sapling instead of seed. The field names for drops are identical.
 
 ## Notes
-
-Soils can be a mix of tag references (#namespace:tag) and individual item IDs. Use tag references wherever possible — they automatically pick up new entries without recipe changes.
-
-The chance field on drops is independent per entry. Multiple drops can all fire on the same harvest.
+* Soils can be a mix of tag references (#namespace:tag) and individual item IDs. Use tag references wherever possible — they automatically pick up new entries without recipe changes.
+* The chance field on drops is independent per entry. Multiple drops can all fire on the same harvest.
