@@ -8,5 +8,3 @@ This wiki covers everything you need to add support for new mods — crops, tree
 - [Soil Tags](Soil-Tags)
 - [Data Maps](Data-Maps)
 - [Datapack Structure](Datapack-Structure)
-- [KubeJS Scripts](KubeJS-Scripts)
-- [Worked Example: Pantry for Blockheads](Worked-Example)
