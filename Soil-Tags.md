@@ -16,3 +16,5 @@ Soils are controlled by item tags. Using tags in your recipe `soils` array means
 | `#agritechevolved:stone_soils` | Stone and cobblestone variants. |
 | `#agritechevolved:end_soils` | End-dimension soils (end stones). |
 | `#agritechevolved:ma_tier1_soils` through `#agritechevolved:ma_tier5_soils` | Mystical Agriculture farmland tiers. |
+
+Setting `"replace": false` merges your entries with the existing tag rather than overriding it.
