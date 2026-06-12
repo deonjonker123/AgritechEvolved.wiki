@@ -1,0 +1,48 @@
+Data maps assign properties to items without modifying recipes. ATE use two data maps: **fertilizers** and **soil modifiers**.
+---
+## Fertilizer Data Map
+Registers an item as a valid fertilizer and sets its speed and yield multipliers.
+**File path:** `data/agritechevolved/data_maps/item/fertilizers/<your_file>.json`
+```json
+{
+  "values": {
+    "modid:fertilizer_item": {
+      "speed_multiplier": 1.5,
+      "yield_multiplier": 1.5
+    }
+  }
+}
+```
+Field
+| Field | Type | Description |
+|-------|------|-------------|
+| `speed_multiplier` | `float` | Multiplier applied to growth speed. `1.0` = no change, `2.0` = twice as fast. |
+| `yield_multiplier` | `float` | Multiplier applied to harvest output count. |
+
+Built-in Fertilizer Values
+| Item | Speed | Yield |
+|------|-------|-------|
+| `minecraft:bone_meal` | `1.2` | `1.2` |
+| `agritechevolved:biomass` | `1.4` | `1.4` |
+| `agritechevolved:compacted_biomass` | `1.8` | `1.8` |
+| `mysticalagriculture:mystical_fertilizer` | `1.6` | `1.6` |
+
+### Soil Modifier Data Map
+
+Assigns a growth speed modifier to a soil block. Only affects the block's growth rate — does not make the block a valid soil on its own (add it to the appropriate tag for that).
+
+File path: `data/agritechevolved/data_maps/item/soil_modifiers/<your_file>.json`
+
+```json
+{
+  "values": {
+    "modid:soil_block": {
+      "growth_modifier": 1.25
+    }
+  }
+}
+```
+Fields
+| Field | Type | Description |
+|-------|------|-------------|
+| `growth_modifier` | `float` | Multiplier applied to growth speed for this soil. `1.0` = base speed, `2.0` = twice as fast, `0.5` = half speed. |
