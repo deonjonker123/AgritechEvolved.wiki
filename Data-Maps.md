@@ -1,4 +1,4 @@
-Data maps assign properties to items without modifying recipes. ATE use two data maps: **fertilizers** and **soil modifiers**.
+Data maps assign properties to items without modifying recipes. ATE uses two data maps: **fertilizers** and **soil modifiers**.
 ---
 ## Fertilizer Data Map
 Registers an item as a valid fertilizer and sets its speed and yield multipliers.
@@ -19,13 +19,17 @@ Field
 | `speed_multiplier` | `float` | Multiplier applied to growth speed. `1.0` = no change, `2.0` = twice as fast. |
 | `yield_multiplier` | `float` | Multiplier applied to harvest output count. |
 
-Built-in Fertilizer Values
+## Built-in Fertilizer Values
 | Item | Speed | Yield |
 |------|-------|-------|
 | `minecraft:bone_meal` | `1.2` | `1.2` |
+| `agritechevolved:crude_biomass` | `1.1` | `1.1` |
 | `agritechevolved:biomass` | `1.4` | `1.4` |
 | `agritechevolved:compacted_biomass` | `1.8` | `1.8` |
+| `immersiveengineering:fertilizer` | `1.4` | `1.4` |
+| `forbidden_arcanus:arcane_bone_meal` | `1.5` | `1.5` |
 | `mysticalagriculture:mystical_fertilizer` | `1.6` | `1.6` |
+| `mysticalagriculture:fertilized_essence` | `1.4` | `1.4` |
 
 ### Soil Modifier Data Map
 
