@@ -1,7 +1,7 @@
 Data maps assign properties to items without modifying recipes. ATE uses two data maps: **fertilizers** and **soil modifiers**.
 ---
 ## Fertilizer Data Map
-Registers an item as a valid fertilizer and sets its speed and yield multipliers.
+Registers an item as a valid fertilizer and sets its speed and yield multipliers. You can override existing fertilizer speed and yield multipliers here too.
 **File path:** `data/agritechevolved/data_maps/item/fertilizers.json`
 ```json
 {
