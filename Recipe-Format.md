@@ -6,7 +6,7 @@ All planter recipes are JSON files loaded from `data/<namespace>/recipe/planter/
 
 **Type:** `agritechevolved:crop`
 
-**File location:** `data/agritechevolved/recipe/planter/crops/<mod_id>/<seed_name>.json`
+**File location:** `data/agritechevolved/recipe/planter/crop/<mod_id>/<seed_name>.json`
 
 ```json
 {
@@ -51,7 +51,7 @@ Drop Entry Fields
 ## Tree Recipe
 Type: `agritechevolved:tree`
 
-File location: `data/agritechevolved/recipe/planter/trees/<mod_id>/<sapling_name>.json`
+File location: `data/agritechevolved/recipe/planter/tree/<mod_id>/<sapling_name>.json`
 
 ```json
 {
