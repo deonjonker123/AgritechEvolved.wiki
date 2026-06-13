@@ -35,7 +35,7 @@ Field
 
 Assigns a growth speed modifier to a soil block. Only affects the block's growth rate — does not make the block a valid soil on its own (add it to the appropriate tag for that).
 
-File path: `data/agritechevolved/data_maps/item/soil_modifiers/<your_file>.json`
+File path: `data/agritechevolved/data_maps/item/soil_modifiers.json`
 
 ```json
 {
