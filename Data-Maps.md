@@ -2,7 +2,7 @@ Data maps assign properties to items without modifying recipes. ATE uses two dat
 ---
 ## Fertilizer Data Map
 Registers an item as a valid fertilizer and sets its speed and yield multipliers.
-**File path:** `data/agritechevolved/data_maps/item/fertilizers/<your_file>.json`
+**File path:** `data/agritechevolved/data_maps/item/fertilizers.json`
 ```json
 {
   "values": {
