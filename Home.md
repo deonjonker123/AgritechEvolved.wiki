@@ -1,4 +1,4 @@
-Welcome to the official compatibility wiki for Agritech: Evolved (ATE).
+Welcome to the compatibility wiki for Agritech: Evolved (ATE).
 
 This wiki covers everything you need to add support for new mods — crops, trees, soils, and fertilizers — using datapacks.
 
